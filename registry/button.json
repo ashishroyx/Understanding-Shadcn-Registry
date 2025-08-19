@@ -1,0 +1,20 @@
+{
+  "name": "button",
+  "type": "component",
+  "files": [
+    {
+      "path": "components/ui/button.tsx",
+      "content": "/components/ui/button.tsx"
+    }
+  ],
+  "dependencies": [
+    "class-variance-authority",
+    "clsx",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "utils"
+  ],
+  "description": "A customizable button component with multiple variants and sizes",
+  "keywords": ["button", "ui", "component", "interactive"]
+}

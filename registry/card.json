@@ -1,0 +1,19 @@
+{
+  "name": "card",
+  "type": "component",
+  "files": [
+    {
+      "path": "components/ui/card.tsx",
+      "content": "/components/ui/card.tsx"
+    }
+  ],
+  "dependencies": [
+    "clsx",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "utils"
+  ],
+  "description": "A flexible card component with header, content, and footer sections",
+  "keywords": ["card", "ui", "component", "layout", "container"]
+}
