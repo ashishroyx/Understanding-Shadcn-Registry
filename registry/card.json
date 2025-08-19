@@ -1,10 +1,12 @@
 {
   "name": "card",
-  "type": "component",
+  "type": "registry:component",
   "files": [
     {
+      "name": "card.tsx",
       "path": "components/ui/card.tsx",
-      "content": "/components/ui/card.tsx"
+      "content": "/components/ui/card.tsx",
+      "type": "registry:ui"
     }
   ],
   "dependencies": [

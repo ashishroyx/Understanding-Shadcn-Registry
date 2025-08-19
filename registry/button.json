@@ -1,10 +1,12 @@
 {
   "name": "button",
-  "type": "component",
+  "type": "registry:component",
   "files": [
     {
+      "name": "button.tsx",
       "path": "components/ui/button.tsx",
-      "content": "/components/ui/button.tsx"
+      "content": "/components/ui/button.tsx",
+      "type": "registry:ui"
     }
   ],
   "dependencies": [
